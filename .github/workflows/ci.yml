@@ -76,4 +76,13 @@ jobs:
 
       - name: Run tests
         working-directory: /home/runner/frappe-bench
-        run: bench --site test_site run-tests --app grenswerk
+        run: |
+          set -o pipefail
+          bench --site test_site run-tests --app grenswerk 2>&1 | tee /tmp/tests.log
+
+      - name: Show failures as annotation
+        if: failure()
+        run: |
+          tail -c 60000 /tmp/tests.log | grep -v '^\s*$' | tail -n 150 > /tmp/tail.log || true
+          body=$(sed -e 's/%/%25/g' /tmp/tail.log | sed -e ':a;N;$!ba;s/\n/%0A/g')
+          echo "::error title=Test output::${body}"
