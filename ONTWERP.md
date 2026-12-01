@@ -1,11 +1,11 @@
 # Grenswerk — ontwerp eerste versie
 
-Werktitel. Open source uitbreiding op [Frappe HR](https://github.com/frappe/hrms) voor kleine uitzendbureaus die in Nederland en Duitsland werken (BV + GmbH). Eerste gebruiker: Marks bureau (4 eigen medewerkers, 0–1 uitzendkracht).
+Werktitel. Open source uitbreiding op [Frappe HR](https://github.com/frappe/hrms) voor kleine uitzendbureaus die in Nederland en Duitsland werken (BV + GmbH). Eerste gebruiker: Marks bureau (2 eigen medewerkers, 0–1 uitzendkracht; geen OR of Betriebsrat).
 
 ## Keuze: Frappe app, geen eigen systeem
 - Frappe HR levert al: medewerkers, bedrijven (BV en GmbH als twee Companies), rollen, NL/DE-vertaling, meldingen, wijzigingslog, verlof en verzuim voor later. Dat bouwen we niet opnieuw.
 - Wij bouwen alleen wat ontbreekt: plaatsingen bij inleners, wettelijke termijnen en documenten met vervaldatum.
-- Salaris blijft buiten het systeem: HelloFlex (NL) en een Steuerberater/Lohnbüro (DE). In DE werkt nu niemand (1 dec 2026); een Steuerberater regelen vóór de eerste Duitse medewerker.
+- Salaris blijft buiten het systeem: HelloFlex (NL, gecertificeerde koppeling met de Belastingdienst voor de loonaangifte) en een Steuerberater/Lohnbüro (DE). In DE werkt nu niemand (1 dec 2026); een Steuerberater regelen vóór de eerste Duitse medewerker.
 - Nadeel: Python/Frappe in plaats van PHP, en zwaarder om te hosten (Docker, eigen MariaDB en Redis). Acceptabel; de server heeft ruimte.
 
 ## Gegevens (doctypes)
