@@ -37,8 +37,8 @@ def make_customer(construction=0):
 		{
 			"doctype": "Customer",
 			"customer_name": f"_Test Client {frappe.generate_hash(length=8)}",
-			"customer_group": "All Customer Groups",
-			"territory": "All Territories",
+			"customer_group": frappe.db.get_value("Customer Group", {"is_group": 0}),
+			"territory": frappe.db.get_value("Territory", {"is_group": 0}),
 			"gw_construction_main_trade": construction,
 		}
 	).insert()

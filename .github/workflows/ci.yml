@@ -70,6 +70,8 @@ jobs:
           bench get-app --skip-assets --branch "$ERPNEXT_BRANCH" erpnext https://github.com/frappe/erpnext
           bench get-app --skip-assets --branch "$HRMS_BRANCH" hrms https://github.com/frappe/hrms
           bench get-app --skip-assets grenswerk "$GITHUB_WORKSPACE"
+          # Frappe needs its assets.json when ERPNext prepares the tests
+          CI=Yes bench build --app frappe
           bench new-site test_site --db-root-password root --admin-password admin --mariadb-user-host-login-scope=%
           bench --site test_site install-app erpnext hrms grenswerk
           bench --site test_site set-config allow_tests true
@@ -83,6 +85,6 @@ jobs:
       - name: Show failures as annotation
         if: failure()
         run: |
-          tail -c 60000 /tmp/tests.log | grep -v '^\s*$' | tail -n 150 > /tmp/tail.log || true
+          tail -c 60000 /tmp/tests.log | grep -v '^\s*$' | tail -n 300 > /tmp/tail.log || true
           body=$(sed -e 's/%/%25/g' /tmp/tail.log | sed -e ':a;N;$!ba;s/\n/%0A/g')
           echo "::error title=Test output::${body}"
