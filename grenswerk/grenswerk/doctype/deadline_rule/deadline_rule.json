@@ -1,0 +1,133 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "format:{country}-{deadline_type}",
+ "creation": "2026-12-01 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "country",
+  "deadline_type",
+  "enabled",
+  "column_break_length",
+  "length",
+  "unit",
+  "max_gap",
+  "gap_unit",
+  "legal_basis_section",
+  "legal_basis"
+ ],
+ "fields": [
+  {
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Country",
+   "options": "Country",
+   "reqd": 1
+  },
+  {
+   "fieldname": "deadline_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Deadline Type",
+   "options": "Equal pay\nMaximum duration\nCAO phase",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "column_break_length",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "length",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Length",
+   "reqd": 1
+  },
+  {
+   "default": "Months",
+   "fieldname": "unit",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Unit",
+   "options": "Months\nWeeks",
+   "reqd": 1
+  },
+  {
+   "description": "Earlier placements at the same client count when each interruption was at most this long. 0: only directly following placements count.",
+   "fieldname": "max_gap",
+   "fieldtype": "Int",
+   "label": "Maximum Interruption"
+  },
+  {
+   "default": "Months",
+   "fieldname": "gap_unit",
+   "fieldtype": "Select",
+   "label": "Interruption Unit",
+   "options": "Months\nWeeks"
+  },
+  {
+   "fieldname": "legal_basis_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "legal_basis",
+   "fieldtype": "Small Text",
+   "label": "Legal Basis"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-01 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Grenswerk",
+ "name": "Deadline Rule",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR User",
+   "share": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

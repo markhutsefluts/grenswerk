@@ -1,0 +1,226 @@
+# German translations for Grenswerk.
+# License: GNU General Public License v3.
+msgid ""
+msgstr ""
+"Project-Id-Version: grenswerk\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Placement"
+msgstr "Einsatz"
+
+msgid "Compliance Document"
+msgstr "Pflichtdokument"
+
+msgid "Deadline Rule"
+msgstr "Fristregel"
+
+msgid "Upcoming Deadlines"
+msgstr "Anstehende Fristen"
+
+msgid "Grenswerk"
+msgstr "Grenswerk"
+
+msgid "Employee"
+msgstr "Mitarbeiter"
+
+msgid "Employee Name"
+msgstr "Name des Mitarbeiters"
+
+msgid "Lending Company"
+msgstr "Verleiher"
+
+msgid "Client"
+msgstr "Entleiher"
+
+msgid "Country of Work"
+msgstr "Einsatzland"
+
+msgid "Job Title"
+msgstr "Tätigkeit"
+
+msgid "Start Date"
+msgstr "Beginn"
+
+msgid "End Date"
+msgstr "Ende"
+
+msgid "Expected or actual last working day."
+msgstr "Voraussichtlicher oder tatsächlicher letzter Arbeitstag."
+
+msgid "Deadlines"
+msgstr "Fristen"
+
+msgid "Calculated from the Deadline Rules of the country of work, including earlier placements of this employee at this client."
+msgstr "Berechnet nach den Fristregeln des Einsatzlandes, einschließlich früherer Einsätze dieses Mitarbeiters bei diesem Entleiher."
+
+msgid "Equal Pay From"
+msgstr "Equal Pay ab"
+
+msgid "Last Day Allowed"
+msgstr "Letzter zulässiger Tag"
+
+msgid "CAO Phase Ends"
+msgstr "Ende der Tarifphase"
+
+msgid "Notes"
+msgstr "Notizen"
+
+msgid "Document Type"
+msgstr "Dokumentart"
+
+msgid "Company"
+msgstr "Unternehmen"
+
+msgid "For documents of the company itself, such as the AÜG permit."
+msgstr "Für Dokumente des Unternehmens selbst, etwa die AÜG-Erlaubnis."
+
+msgid "Valid From"
+msgstr "Gültig ab"
+
+msgid "Valid Until"
+msgstr "Gültig bis"
+
+msgid "File"
+msgstr "Datei"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Deadline Type"
+msgstr "Fristart"
+
+msgid "Enabled"
+msgstr "Aktiv"
+
+msgid "Length"
+msgstr "Länge"
+
+msgid "Unit"
+msgstr "Einheit"
+
+msgid "Maximum Interruption"
+msgstr "Maximale Unterbrechung"
+
+msgid "Earlier placements at the same client count when each interruption was at most this long. 0: only directly following placements count."
+msgstr "Frühere Einsätze beim selben Entleiher werden angerechnet, wenn jede Unterbrechung höchstens so lang war. 0: nur unmittelbar anschließende Einsätze zählen."
+
+msgid "Interruption Unit"
+msgstr "Einheit der Unterbrechung"
+
+msgid "Legal Basis"
+msgstr "Rechtsgrundlage"
+
+msgid "Construction main trade (Bauhauptgewerbe)"
+msgstr "Bauhauptgewerbe"
+
+msgid "Placements in Germany are refused: § 1b AÜG largely bans temporary agency work here."
+msgstr "Einsätze in Deutschland werden abgelehnt: § 1b AÜG verbietet Arbeitnehmerüberlassung hier weitgehend."
+
+msgid "Identity Document"
+msgstr "Ausweisdokument"
+
+msgid "Employment Contract"
+msgstr "Arbeitsvertrag"
+
+msgid "A1 Certificate"
+msgstr "A1-Bescheinigung"
+
+msgid "Customs Notification"
+msgstr "Zoll-Meldung"
+
+msgid "AÜG Permit"
+msgstr "AÜG-Erlaubnis"
+
+msgid "Work Permit"
+msgstr "Arbeitserlaubnis"
+
+msgid "Other"
+msgstr "Sonstiges"
+
+msgid "Equal pay"
+msgstr "Equal Pay"
+
+msgid "Maximum duration"
+msgstr "Höchstüberlassungsdauer"
+
+msgid "CAO phase"
+msgstr "Tarifphase"
+
+msgid "Months"
+msgstr "Monate"
+
+msgid "Weeks"
+msgstr "Wochen"
+
+msgid "End Date cannot be before Start Date."
+msgstr "Das Ende kann nicht vor dem Beginn liegen."
+
+msgid "Client {0} is in the construction main trade (Bauhauptgewerbe). Temporary agency work there is largely banned in Germany (§ 1b AÜG)."
+msgstr "Entleiher {0} gehört zum Bauhauptgewerbe. Arbeitnehmerüberlassung ist dort in Deutschland weitgehend verboten (§ 1b AÜG)."
+
+msgid "This employee already has placement {0} at client {1} in this period."
+msgstr "Dieser Mitarbeiter hat in diesem Zeitraum bereits Einsatz {0} beim Entleiher {1}."
+
+msgid "Documents needed before the start of this placement: {0}"
+msgstr "Vor Beginn dieses Einsatzes erforderlich: {0}"
+
+msgid "Missing documents"
+msgstr "Fehlende Dokumente"
+
+msgid "Set an Employee, a Placement or a Company."
+msgstr "Wählen Sie einen Mitarbeiter, einen Einsatz oder ein Unternehmen."
+
+msgid "Placement {0} belongs to another employee."
+msgstr "Einsatz {0} gehört zu einem anderen Mitarbeiter."
+
+msgid "Valid Until cannot be before Valid From."
+msgstr "Gültig bis kann nicht vor gültig ab liegen."
+
+msgid "Length must be at least 1."
+msgstr "Die Länge muss mindestens 1 sein."
+
+msgid "Maximum Interruption cannot be negative."
+msgstr "Die maximale Unterbrechung kann nicht negativ sein."
+
+msgid "Existing placements keep their dates until they are saved again."
+msgstr "Bestehende Einsätze behalten ihre Daten, bis sie erneut gespeichert werden."
+
+msgid "{0} on {1}: {2} ({3})"
+msgstr "{0} am {1}: {2} ({3})"
+
+msgid "Equal pay from"
+msgstr "Equal Pay ab"
+
+msgid "Last day allowed"
+msgstr "Letzter zulässiger Tag"
+
+msgid "CAO phase ends"
+msgstr "Ende der Tarifphase"
+
+msgid "Document expires"
+msgstr "Dokument läuft ab"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Days Left"
+msgstr "Verbleibende Tage"
+
+msgid "What"
+msgstr "Was"
+
+msgid "Client or Document"
+msgstr "Entleiher oder Dokument"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Reference"
+msgstr "Referenz"
+
+msgid "Days Ahead"
+msgstr "Tage voraus"

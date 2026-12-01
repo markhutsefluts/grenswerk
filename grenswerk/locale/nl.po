@@ -1,0 +1,226 @@
+# Dutch translations for Grenswerk.
+# License: GNU General Public License v3.
+msgid ""
+msgstr ""
+"Project-Id-Version: grenswerk\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Placement"
+msgstr "Plaatsing"
+
+msgid "Compliance Document"
+msgstr "Verplicht document"
+
+msgid "Deadline Rule"
+msgstr "Termijnregel"
+
+msgid "Upcoming Deadlines"
+msgstr "Wat verloopt er"
+
+msgid "Grenswerk"
+msgstr "Grenswerk"
+
+msgid "Employee"
+msgstr "Medewerker"
+
+msgid "Employee Name"
+msgstr "Naam medewerker"
+
+msgid "Lending Company"
+msgstr "Uitlenend bedrijf"
+
+msgid "Client"
+msgstr "Inlener"
+
+msgid "Country of Work"
+msgstr "Land van werk"
+
+msgid "Job Title"
+msgstr "Functie"
+
+msgid "Start Date"
+msgstr "Startdatum"
+
+msgid "End Date"
+msgstr "Einddatum"
+
+msgid "Expected or actual last working day."
+msgstr "Verwachte of werkelijke laatste werkdag."
+
+msgid "Deadlines"
+msgstr "Termijnen"
+
+msgid "Calculated from the Deadline Rules of the country of work, including earlier placements of this employee at this client."
+msgstr "Berekend met de termijnregels van het land van werk, inclusief eerdere plaatsingen van deze medewerker bij deze inlener."
+
+msgid "Equal Pay From"
+msgstr "Equal pay vanaf"
+
+msgid "Last Day Allowed"
+msgstr "Laatste toegestane dag"
+
+msgid "CAO Phase Ends"
+msgstr "Einde cao-fase"
+
+msgid "Notes"
+msgstr "Notities"
+
+msgid "Document Type"
+msgstr "Soort document"
+
+msgid "Company"
+msgstr "Bedrijf"
+
+msgid "For documents of the company itself, such as the AÜG permit."
+msgstr "Voor documenten van het bedrijf zelf, zoals de AÜG-vergunning."
+
+msgid "Valid From"
+msgstr "Geldig vanaf"
+
+msgid "Valid Until"
+msgstr "Geldig tot"
+
+msgid "File"
+msgstr "Bestand"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Deadline Type"
+msgstr "Soort termijn"
+
+msgid "Enabled"
+msgstr "Actief"
+
+msgid "Length"
+msgstr "Lengte"
+
+msgid "Unit"
+msgstr "Eenheid"
+
+msgid "Maximum Interruption"
+msgstr "Maximale onderbreking"
+
+msgid "Earlier placements at the same client count when each interruption was at most this long. 0: only directly following placements count."
+msgstr "Eerdere plaatsingen bij dezelfde inlener tellen mee als elke onderbreking hooguit zo lang was. 0: alleen direct aansluitende plaatsingen tellen mee."
+
+msgid "Interruption Unit"
+msgstr "Eenheid onderbreking"
+
+msgid "Legal Basis"
+msgstr "Wettelijke grondslag"
+
+msgid "Construction main trade (Bauhauptgewerbe)"
+msgstr "Bouwhoofdbedrijf (Bauhauptgewerbe)"
+
+msgid "Placements in Germany are refused: § 1b AÜG largely bans temporary agency work here."
+msgstr "Plaatsingen in Duitsland worden geweigerd: § 1b AÜG verbiedt uitzendwerk hier grotendeels."
+
+msgid "Identity Document"
+msgstr "Identiteitsbewijs"
+
+msgid "Employment Contract"
+msgstr "Arbeidsovereenkomst"
+
+msgid "A1 Certificate"
+msgstr "A1-verklaring"
+
+msgid "Customs Notification"
+msgstr "Zoll-Meldung"
+
+msgid "AÜG Permit"
+msgstr "AÜG-vergunning"
+
+msgid "Work Permit"
+msgstr "Tewerkstellingsvergunning"
+
+msgid "Other"
+msgstr "Overig"
+
+msgid "Equal pay"
+msgstr "Equal pay"
+
+msgid "Maximum duration"
+msgstr "Maximale duur"
+
+msgid "CAO phase"
+msgstr "Cao-fase"
+
+msgid "Months"
+msgstr "Maanden"
+
+msgid "Weeks"
+msgstr "Weken"
+
+msgid "End Date cannot be before Start Date."
+msgstr "De einddatum kan niet vóór de startdatum liggen."
+
+msgid "Client {0} is in the construction main trade (Bauhauptgewerbe). Temporary agency work there is largely banned in Germany (§ 1b AÜG)."
+msgstr "Inlener {0} hoort bij het Bauhauptgewerbe. Uitzendwerk is daar in Duitsland grotendeels verboden (§ 1b AÜG)."
+
+msgid "This employee already has placement {0} at client {1} in this period."
+msgstr "Deze medewerker heeft in deze periode al plaatsing {0} bij inlener {1}."
+
+msgid "Documents needed before the start of this placement: {0}"
+msgstr "Nodig vóór de start van deze plaatsing: {0}"
+
+msgid "Missing documents"
+msgstr "Ontbrekende documenten"
+
+msgid "Set an Employee, a Placement or a Company."
+msgstr "Kies een medewerker, een plaatsing of een bedrijf."
+
+msgid "Placement {0} belongs to another employee."
+msgstr "Plaatsing {0} hoort bij een andere medewerker."
+
+msgid "Valid Until cannot be before Valid From."
+msgstr "Geldig tot kan niet vóór geldig vanaf liggen."
+
+msgid "Length must be at least 1."
+msgstr "De lengte moet minstens 1 zijn."
+
+msgid "Maximum Interruption cannot be negative."
+msgstr "De maximale onderbreking kan niet negatief zijn."
+
+msgid "Existing placements keep their dates until they are saved again."
+msgstr "Bestaande plaatsingen houden hun datums tot ze opnieuw worden opgeslagen."
+
+msgid "{0} on {1}: {2} ({3})"
+msgstr "{0} op {1}: {2} ({3})"
+
+msgid "Equal pay from"
+msgstr "Equal pay vanaf"
+
+msgid "Last day allowed"
+msgstr "Laatste toegestane dag"
+
+msgid "CAO phase ends"
+msgstr "Einde cao-fase"
+
+msgid "Document expires"
+msgstr "Document verloopt"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Days Left"
+msgstr "Dagen te gaan"
+
+msgid "What"
+msgstr "Wat"
+
+msgid "Client or Document"
+msgstr "Inlener of document"
+
+msgid "Type"
+msgstr "Soort"
+
+msgid "Reference"
+msgstr "Verwijzing"
+
+msgid "Days Ahead"
+msgstr "Dagen vooruit"
