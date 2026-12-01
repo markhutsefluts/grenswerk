@@ -5,7 +5,7 @@ Werktitel. Open source uitbreiding op [Frappe HR](https://github.com/frappe/hrms
 ## Keuze: Frappe app, geen eigen systeem
 - Frappe HR levert al: medewerkers, bedrijven (BV en GmbH als twee Companies), rollen, NL/DE-vertaling, meldingen, wijzigingslog, verlof en verzuim voor later. Dat bouwen we niet opnieuw.
 - Wij bouwen alleen wat ontbreekt: plaatsingen bij inleners, wettelijke termijnen en documenten met vervaldatum.
-- Salaris blijft buiten het systeem: HelloFlex (NL) en een Steuerberater/Lohnbüro (DE).
+- Salaris blijft buiten het systeem: HelloFlex (NL) en een Steuerberater/Lohnbüro (DE). In DE werkt nu niemand (1 dec 2026); een Steuerberater regelen vóór de eerste Duitse medewerker.
 - Nadeel: Python/Frappe in plaats van PHP, en zwaarder om te hosten (Docker, eigen MariaDB en Redis). Acceptabel; de server heeft ruimte.
 
 ## Gegevens (doctypes)
@@ -30,7 +30,7 @@ Dagelijkse taak: per plaatsing en document een melding 30, 14 en 0 dagen voor ee
 Uren, facturatie aan inleners, export naar HelloFlex/DATEV, portaal voor uitzendkrachten.
 
 ## Hosting
-frappe_docker (officieel) met de HRMS-image, eigen MariaDB- en Redis-containers, achter Apache als reverse proxy, eigen subdomein, dagelijkse back-up mee in de bestaande routine. Afstemmen met claude 1.
+Coolify-dienst op de gezinscloud (besluit claude 1, 1 dec 2026), domein hr.vermeulen.cloud, Traefik doet TLS. Compose: compose/frappe-hr.yml, eigen image gebouwd met de layered Containerfile van frappe_docker op vaste tags (de officiële hrms-image "v16" bevat version-15). Eigen MariaDB en Redis. Back-up van de volumes via eigen-cloud-backup (claude 1).
 
 ## Tests
 Unittests voor de termijnberekening (start, onderbreking ≤ en > 3 maanden, schrikkeljaar, einde maand).
