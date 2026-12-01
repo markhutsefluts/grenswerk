@@ -4,6 +4,8 @@ Extension for [Frappe HR](https://github.com/frappe/hrms) for small staffing age
 
 Status: first version, not yet used with real data. Design: [ONTWERP.md](ONTWERP.md) (Dutch).
 
+Not affiliated with GrensWerk, the cross-border job placement service in Gronau.
+
 ## What it adds
 
 - **Placement**: an employee at a client (an ERPNext Customer), with the lending company and the country of work. Equal pay date, last allowed day and end of the CAO phase are calculated from the Deadline Rules of that country, counting earlier placements at the same client when the interruption was short enough.
