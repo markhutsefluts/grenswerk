@@ -14,6 +14,10 @@ from grenswerk.herinneringen import send_reminders, upcoming
 from grenswerk.install import after_install
 from grenswerk.termijnen import MONTHS, period_end
 
+# The tests make their own records; the automatic chain via Employee and Customer reaches
+# doctypes of apps that are not installed (Payment Gateway).
+IGNORE_TEST_RECORD_DEPENDENCIES = ["Employee", "Company", "Customer", "Country"]
+
 BV = "_Test Grenswerk BV"
 GMBH = "_Test Grenswerk GmbH"
 
