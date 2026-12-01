@@ -4,7 +4,7 @@
 # Image: de officiële ghcr.io/frappe/hrms-tags "v16.x" worden gebouwd uit de version-15-branches
 # (.github/helper/apps.json in frappe/hrms). Daarom bouwt .github/workflows/image.yml in deze repo
 # een eigen image met de layered Containerfile van frappe_docker, op vaste tags:
-# frappe v16.61.0, erpnext v16.61.0, hrms v16.60.1 (docker/apps.json). De server bouwt niets.
+# frappe v16.61.0, erpnext v16.61.0, hrms v16.60.1, grenswerk v0.1.0 (docker/apps.json). De server bouwt niets.
 #
 # Coolify-variabelen:
 #   SERVICE_FQDN_FRONTEND_8080  -> hr.vermeulen.cloud
@@ -13,7 +13,7 @@
 # Servicenamen hebben het voorvoegsel hr- zodat ze niet botsen op een gedeeld netwerk.
 
 x-frappe: &frappe
-  image: ghcr.io/markhutsefluts/grenswerk-frappe-hr:v16.61.0-hrms16.60.1
+  image: ghcr.io/markhutsefluts/grenswerk-frappe-hr:v16.61.0-hrms16.60.1-gw0.1.0
   restart: on-failure
   volumes:
     - sites:/home/frappe/frappe-bench/sites
