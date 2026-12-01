@@ -2,19 +2,18 @@
 # Alleen proefdata tot back-up en toegang op orde zijn.
 #
 # Image: de officiële ghcr.io/frappe/hrms-tags "v16.x" worden gebouwd uit de version-15-branches
-# (.github/helper/apps.json in frappe/hrms), daarom zelf bouwen met de layered Containerfile van
-# frappe_docker, alles op vaste tags: frappe v16.61.0, erpnext v16.61.0, hrms v16.60.1.
+# (.github/helper/apps.json in frappe/hrms). Daarom bouwt .github/workflows/image.yml in deze repo
+# een eigen image met de layered Containerfile van frappe_docker, op vaste tags:
+# frappe v16.61.0, erpnext v16.61.0, hrms v16.60.1 (docker/apps.json). De server bouwt niets.
 #
 # Coolify-variabelen:
 #   SERVICE_FQDN_FRONTEND_8080  -> hr.vermeulen.cloud
 #   SERVICE_PASSWORD_DB         -> MariaDB-root (gegenereerd)
 #   SERVICE_PASSWORD_ADMIN      -> Frappe Administrator (gegenereerd)
-#   APPS_JSON (build secret)    -> [{"url":"https://github.com/frappe/erpnext","branch":"v16.61.0"},{"url":"https://github.com/frappe/hrms","branch":"v16.60.1"}]
 # Servicenamen hebben het voorvoegsel hr- zodat ze niet botsen op een gedeeld netwerk.
 
 x-frappe: &frappe
-  image: grenswerk/frappe-hr:v16.61.0-hrms16.60.1
-  pull_policy: never
+  image: ghcr.io/markhutsefluts/grenswerk-frappe-hr:v16.61.0-hrms16.60.1
   restart: on-failure
   volumes:
     - sites:/home/frappe/frappe-bench/sites
@@ -26,14 +25,6 @@ x-frappe: &frappe
 services:
   hr-backend:
     <<: *frappe
-    pull_policy: build
-    build:
-      context: https://github.com/frappe/frappe_docker.git#0d38679e903d5ad416e9771f3649ca9100ffd65c
-      dockerfile: images/layered/Containerfile
-      args:
-        FRAPPE_BRANCH: v16.61.0
-      secrets:
-        - apps_json
     depends_on:
       hr-configurator:
         condition: service_completed_successfully
@@ -152,10 +143,6 @@ services:
   hr-redis-cache:
     image: redis:6.2.24-alpine
     restart: on-failure
-
-secrets:
-  apps_json:
-    environment: APPS_JSON
 
 volumes:
   db-data:
